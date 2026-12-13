@@ -56,7 +56,7 @@ h2{font-size:clamp(34px,10.5vw,54px);font-weight:800}
 .on .bar u i{width:var(--w)}
 .bar.top u i{background:var(--gold)}.bar em{font-style:normal;text-align:right;font-weight:700}
 .bar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.g .bar u,.li .bar u,.m .bar u,.w .bar u{background:rgba(43,10,30,.12)}.g .bar u i,.li .bar u i,.m .bar u i{background:var(--pink)}
+.g .bar u,.li .bar u,.m .bar u,.w .bar u{background:rgba(43,10,30,.12)}.g .bar u i,.li .bar u i,.m .bar u i,.w .bar u i{background:var(--pink)}.w .bar.top u i{background:var(--gold)}.tight{gap:8px}.tight .card{padding:9px 14px}.tight .card.row{font-size:15px}.tight h2{font-size:clamp(30px,9vw,44px)}.row small{display:block;font-size:12px;opacity:.8}
 .cols{display:flex;align-items:flex-end;gap:5px;height:220px}
 .cols div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:11px;gap:4px}
 .cols i{display:block;width:100%;border-radius:8px 8px 0 0;background:#fff;height:0;transition:height 1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*.12s + .3s)}
@@ -91,17 +91,16 @@ canvas{position:absolute;inset:0;z-index:3;pointer-events:none;width:100%;height
 
 <!-- 1 -->
 <section class="s p" data-ms="6500"><div class="blob" style="width:260px;height:260px;background:var(--plum);right:-80px;top:-50px"></div><div class="blob" style="width:120px;height:120px;background:var(--gold);left:-30px;bottom:120px;animation-delay:-2s"></div>
-<p class="k a" style="--i:0">28 Jan – 4 Dec 2026</p>
 <h1 class="big a" style="--i:1;font-size:clamp(54px,17vw,96px)">SCA Abeokuta <span class="hl">Wrapped</span></h1>
 <p class="k a" style="--i:2">Every Friday night, birthday and “Queen” you sent this year, all in one place.</p>
 <p class="hint">Tap to continue · hold to pause</p></section>
 
 <!-- 2 -->
 <section class="s pl" data-ms="6500"><canvas data-fx="hearts"></canvas>
-<p class="k a" style="--i:0">It all started on 31 January, when</p>
-<div class="big hl a" style="--i:1"><span data-n="288">0</span></div>
-<h2 class="a" style="--i:2">queens were added to the group in one night.</h2>
-<p class="k a" style="--i:3">Since then, <b data-n="84">0</b> of you have sent a message. <b data-n="21">0</b> sent 10 or more.</p></section>
+<p class="k a" style="--i:0">Our community is home to</p>
+<div class="big hl a" style="--i:1"><span data-n="299">0</span>+</div>
+<h2 class="a" style="--i:2">queens, and counting.</h2>
+<p class="k a" style="--i:3"><b data-n="84">0</b> of you sent a message this year. <b data-n="21">0</b> sent 10 or more.</p></section>
 
 <!-- 3 -->
 <section class="s g" data-ms="7000"><p class="k a" style="--i:0">In 2026 you sent</p>
@@ -126,7 +125,7 @@ canvas{position:absolute;inset:0;z-index:3;pointer-events:none;width:100%;height
 <p class="k a" style="--i:0">March was International Women’s Day</p>
 <h2 class="a" style="--i:1">Give to <span class="hl">Gain</span> 💖</h2>
 <div class="chips a" style="--i:2"><span><b>9 Mar</b>Share what you know</span><span><b>10 Mar</b>Give your time</span><span><b>11 Mar</b>Speak up</span><span><b>12 Mar</b>Lift someone</span><span><b>13 Mar</b>Use your skills</span></div>
-<div class="card a" style="--i:3"><b>IWD Outreach, 28 March</b><span class="sm">With GDG FUNAAB at ICT Cafe 2, FUNAAB. 10 AM start.</span></div></section>
+<div class="card a" style="--i:3"><b>IWD Outreach: 3 locations</b><span class="sm">1. Abeokuta Grammar School<br>2. FUNAAB, Federal University of Agriculture, Abeokuta (with GDG FUNAAB)<br>3. Gideon Orphanage</span></div></section>
 
 <!-- 7 -->
 <section class="s w" data-ms="9500"><h2 class="a" style="--i:0">Who chatted the <span class="hl">most</span></h2>
@@ -182,23 +181,25 @@ canvas{position:absolute;inset:0;z-index:3;pointer-events:none;width:100%;height
 <p class="k a" style="--i:3">The top four busiest days were all trivia nights: 17 Jul (654), 10 Jul (530), 14 Aug (459) and 11 Sep (266).</p></section>
 
 <!-- 14 -->
-<section class="s w" data-ms="12500"><h2 class="a" style="--i:0">Our year in <span class="hl">events</span></h2>
+<section class="s w tight" data-ms="13000"><h2 class="a" style="--i:0">Our year in <span class="hl">events</span></h2>
 <div class="card row a" style="--i:1"><span class="d">28 Feb</span><span>LinkedIn Visibility Masterclass</span></div>
-<div class="card row a" style="--i:2"><span class="d">28 Mar</span><span>IWD Outreach at FUNAAB</span></div>
-<div class="card row a" style="--i:3"><span class="d">18 Apr</span><span>Technical Deep Dive Program opens</span></div>
-<div class="card row a" style="--i:4"><span class="d">12 May</span><span>Demystifying Tech, 2 days</span></div>
-<div class="card row a" style="--i:5"><span class="d">10 Jul</span><span>Job Application Webinar Series</span></div>
-<div class="card row a" style="--i:6"><span class="d">1 Aug</span><span>Webinar with SCA Abuja</span></div>
-<div class="card row a" style="--i:7"><span class="d">27 Aug</span><span>AI Forward, 2 days</span></div></section>
+<div class="card row a" style="--i:2"><span class="d">18 Mar</span><span>IWD Outreach: Abeokuta Grammar School<small>Reached 600+ female students</small></span></div>
+<div class="card row a" style="--i:3"><span class="d">28 Mar</span><span>IWD Outreach: FUNAAB, Federal University of Agriculture, Abeokuta</span></div>
+<div class="card row a" style="--i:4"><span class="d">28 Mar</span><span>IWD Outreach: Gideon Orphanage</span></div>
+<div class="card row a" style="--i:5"><span class="d">18 Apr</span><span>Technical Deep Dive Program opens</span></div>
+<div class="card row a" style="--i:6"><span class="d">12 May</span><span>Demystifying Tech, 2 days</span></div>
+<div class="card row a" style="--i:7"><span class="d">10 Jul</span><span>Job Application Webinar Series</span></div></section>
 
 <!-- 15 -->
-<section class="s p" data-ms="10000"><h2 class="a" style="--i:0">The home stretch</h2>
-<div class="card row a" style="--i:1"><span class="d">19 Sep</span><span>SCA Summit 2026, ten years of SCA</span></div>
-<div class="card row a" style="--i:2"><span class="d">24 Sep</span><span>BuildHer Hackathon</span></div>
-<div class="card row a" style="--i:3"><span class="d">17 Oct</span><span>Pre-DevFest Series</span></div>
-<div class="card row a" style="--i:4"><span class="d">31 Oct</span><span>DevFest Abeokuta with GDG Abeokuta</span></div>
-<div class="card row a" style="--i:5"><span class="d">28 Nov</span><span>Beyond the CV with Precious Egwuenu</span></div>
-<div class="card row a" style="--i:6"><span class="d">4 Dec</span><span>End-of-Year Party 🎉</span></div></section>
+<section class="s p tight" data-ms="11000"><h2 class="a" style="--i:0">The home stretch</h2>
+<div class="card row a" style="--i:0"><span class="d">1 Aug</span><span>Webinar with SCA Abuja</span></div>
+<div class="card row a" style="--i:1"><span class="d">27 Aug</span><span>AI Forward, 2 days</span></div>
+<div class="card row a" style="--i:2"><span class="d">19 Sep</span><span>SCA Summit 2026, ten years of SCA</span></div>
+<div class="card row a" style="--i:3"><span class="d">24 Sep</span><span>BuildHer Hackathon</span></div>
+<div class="card row a" style="--i:4"><span class="d">17 Oct</span><span>Pre-DevFest Series</span></div>
+<div class="card row a" style="--i:5"><span class="d">31 Oct</span><span>DevFest Abeokuta with GDG Abeokuta</span></div>
+<div class="card row a" style="--i:6"><span class="d">28 Nov</span><span>Beyond the CV with Precious Egwuenu</span></div>
+<div class="card row a" style="--i:7"><span class="d">4 Dec</span><span>End-of-Year Party 🎉</span></div></section>
 
 <!-- 16 -->
 <section class="s li" data-ms="9500"><canvas data-fx="confetti"></canvas><h2 class="a" style="--i:0">Birthday season 🎂</h2>
@@ -223,8 +224,7 @@ canvas{position:absolute;inset:0;z-index:3;pointer-events:none;width:100%;height
 <p class="k a" style="--i:0">From the very first masterclass to the last party</p>
 <h1 class="big a" style="--i:1;font-size:clamp(50px,16vw,90px)">Thank you, <span class="hl">Queens</span> 👑</h1>
 <p class="k a" style="--i:2">SCA Abeokuta is what it is because you keep showing up. See you in 2027. 💗</p>
-<button class="btn a" style="--i:3" id="replay">Replay</button>
-<p class="sm a" style="--i:4">Built from the group chat, 28 Jan – 4 Dec 2026.</p></section>
+<button class="btn a" style="--i:3" id="replay">Replay</button></section>
 </div>
 
 <script>
